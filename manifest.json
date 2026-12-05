@@ -1,0 +1,29 @@
+{
+    "schemaVersion": 1,
+    "note": "Pointer file for the cloak-pro-nopatch runtime: which patched CloakBrowser builds exist, where to download them, and what to verify. One entry per published build; keep only the newest 2-3 archives live and mark older ones \"retired\": true.",
+    "builds": [
+        {
+            "version": "158.0.8127.36.1",
+            "platform": "windows-x64",
+            "latest": true,
+            "retired": false,
+            "archive": {
+                "name": "chromium-158.0.8127.36.1-pro-patched.zip",
+                "bytes": 236544877,
+                "sha256": "3b709851ec5789330f38d16f56beec4473d1e5ac13043332de9d403201bb86e3",
+                "urls": [
+                    "https://github.com/seansongx/chromium-builds/releases/download/build-v158.0.8127.36.1/chromium-158.0.8127.36.1-pro-patched.zip"
+                ]
+            },
+            "dll": {
+                "sha256Pristine": "6831dc797583503d777316c813d13df2372f13cf9b19969d6a78ff7c5f994df9",
+                "sha256Patched": "e4f258ef820723c909ab2c3b519ef644ed30c76ea120de044fe40a29be94fd33",
+                "verifyVa": "0x1891c10e0",
+                "sites": 4
+            },
+            "files": 352,
+            "minToolkit": "1.4.0",
+            "publishedAt": null
+        }
+    ]
+}
