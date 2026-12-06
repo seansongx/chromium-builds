@@ -1,6 +1,6 @@
 {
     "schemaVersion": 1,
-    "note": "Pointer file for the cloak-pro-nopatch runtime: which patched CloakBrowser builds exist, where to download them, and what to verify. One entry per published build; keep only the newest 2-3 archives live and mark older ones \"retired\": true.",
+    "note": "Which patched CloakBrowser builds exist, where to download them, what to verify.",
     "builds": [
         {
             "version": "158.0.8127.36.1",
@@ -12,6 +12,7 @@
                 "bytes": 236544877,
                 "sha256": "3b709851ec5789330f38d16f56beec4473d1e5ac13043332de9d403201bb86e3",
                 "urls": [
+                    "https://gitlab.com/api/v4/projects/crazysong%2Fchromium-builds/packages/generic/cloakbrowser-windows/158%2E0%2E8127%2E36%2E1/chromium-158%2E0%2E8127%2E36%2E1-pro-patched%2Ezip",
                     "https://github.com/seansongx/chromium-builds/releases/download/build-v158.0.8127.36.1/chromium-158.0.8127.36.1-pro-patched.zip"
                 ]
             },
