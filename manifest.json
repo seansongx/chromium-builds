@@ -12,8 +12,9 @@
                 "bytes": 236544877,
                 "sha256": "3b709851ec5789330f38d16f56beec4473d1e5ac13043332de9d403201bb86e3",
                 "urls": [
-                    "https://gitlab.com/api/v4/projects/crazysong%2Fchromium-builds/packages/generic/cloakbrowser-windows/158%2E0%2E8127%2E36%2E1/chromium-158%2E0%2E8127%2E36%2E1-pro-patched%2Ezip",
-                    "https://github.com/seansongx/chromium-builds/releases/download/build-v158.0.8127.36.1/chromium-158.0.8127.36.1-pro-patched.zip"
+                    "https://gitlab.com/api/v4/projects/crazysong%2Fchromium-builds/packages/generic/cloakbrowser-windows/158.0.8127.36.1/chromium-158.0.8127.36.1-pro-patched.zip",
+                    "https://github.com/seansongx/chromium-builds/releases/download/build-v158.0.8127.36.1/chromium-158.0.8127.36.1-pro-patched.zip",
+                    "https://gitlab.com/api/v4/projects/crazysong%2Fchromium-builds/packages/generic/cloakbrowser-windows/158%2E0%2E8127%2E36%2E1/chromium-158%2E0%2E8127%2E36%2E1-pro-patched%2Ezip"
                 ]
             },
             "dll": {
@@ -24,7 +25,7 @@
             },
             "files": 352,
             "minToolkit": "1.4.0",
-            "publishedAt": "2026-12-05T11:02:53.928Z"
+            "publishedAt": "2026-12-06T10:23:27.762Z"
         }
     ]
 }
