@@ -1,30 +1,46 @@
 {
-    "schemaVersion":  1,
-    "note":  "Which patched CloakBrowser builds exist, where to download them, what to verify.",
-    "builds":  [
-                   {
-                       "version":  "158.0.8127.36.1",
-                       "platform":  "windows-x64",
-                       "latest":  true,
-                       "retired":  false,
-                       "archive":  {
-                                       "name":  "chromium-158.0.8127.36.1-pro-patched.zip",
-                                       "bytes":  236543329,
-                                       "sha256":  "08313a10c657fdb2194a33408ca4367ed5005ca5d9bcac8b83b682cb98fa6d62",
-                                       "urls":  [
-                                                    "https://gitlab.com/api/v4/projects/crazysong%2Fchromium-builds/packages/generic/cloakbrowser-windows/158.0.8127.36.1/chromium-158.0.8127.36.1-pro-patched.zip",
-                                                    "https://github.com/seansongx/chromium-builds/releases/download/build-v158.0.8127.36.1/chromium-158.0.8127.36.1-pro-patched.zip"
-                                                ]
-                                   },
-                       "dll":  {
-                                   "sha256Pristine":  "6831dc797583503d777316c813d13df2372f13cf9b19969d6a78ff7c5f994df9",
-                                   "sha256Patched":  "e4f258ef820723c909ab2c3b519ef644ed30c76ea120de044fe40a29be94fd33",
-                                   "verifyVa":  "0x1891c10e0",
-                                   "sites":  4
-                               },
-                       "files":  353,
-                       "minToolkit":  "1.4.0",
-                       "publishedAt":  "2026-12-06T13:36:47.691Z"
-                   }
-               ]
+    "schemaVersion": 1,
+    "note": "Which patched CloakBrowser builds exist, where to download them, what to verify.",
+    "builds": [
+        {
+            "version": "158.0.8127.36.1",
+            "platform": "macos-arm64",
+            "latest": true,
+            "retired": false,
+            "archive": {
+                "name": "CloakBrowser-158.0.8127.36.1-macos-arm64-patched.zip",
+                "bytes": 179644818,
+                "sha256": "416b16fbafc4f6e2535e98fb340b12c134b72bcd0ac0a05415e1a5ca6c0db847",
+                "urls": [
+                    "https://gitlab.com/api/v4/projects/crazysong%2Fchromium-builds/packages/generic/cloakbrowser-macos/158.0.8127.36.1/CloakBrowser-158.0.8127.36.1-macos-arm64-patched.zip",
+                    "https://github.com/seansongx/chromium-builds/releases/download/build-v158.0.8127.36.1/CloakBrowser-158.0.8127.36.1-macos-arm64-patched.zip"
+                ]
+            },
+            "publishedAt": "2026-12-07T10:05:57.656Z"
+        },
+        {
+            "version": "158.0.8127.36.1",
+            "platform": "windows-x64",
+            "latest": true,
+            "retired": false,
+            "archive": {
+                "name": "chromium-158.0.8127.36.1-pro-patched.zip",
+                "bytes": 236543329,
+                "sha256": "08313a10c657fdb2194a33408ca4367ed5005ca5d9bcac8b83b682cb98fa6d62",
+                "urls": [
+                    "https://gitlab.com/api/v4/projects/crazysong%2Fchromium-builds/packages/generic/cloakbrowser-windows/158.0.8127.36.1/chromium-158.0.8127.36.1-pro-patched.zip",
+                    "https://github.com/seansongx/chromium-builds/releases/download/build-v158.0.8127.36.1/chromium-158.0.8127.36.1-pro-patched.zip"
+                ]
+            },
+            "dll": {
+                "sha256Pristine": "6831dc797583503d777316c813d13df2372f13cf9b19969d6a78ff7c5f994df9",
+                "sha256Patched": "e4f258ef820723c909ab2c3b519ef644ed30c76ea120de044fe40a29be94fd33",
+                "verifyVa": "0x1891c10e0",
+                "sites": 4
+            },
+            "files": 353,
+            "minToolkit": "1.4.0",
+            "publishedAt": "2026-12-06T13:36:47.691Z"
+        }
+    ]
 }
