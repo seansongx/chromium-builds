@@ -24,11 +24,11 @@
             "latest": true,
             "retired": false,
             "archive": {
-                "name": "chromium-158.0.8127.36.1-pro-noserver.zip",
+                "name": "chromium-158.0.8127.36.1.zip",
                 "bytes": 236543187,
-                "sha256": "cbd90cb5b87697cdad1fabda4679c1a68e2ad187ac9bca43014ed638b4d24711",
+                "sha256": "8523a554511103c97a89135edb8560c9bc1d877dba219bdb241ff5835a0c63e5",
                 "urls": [
-                    "https://github.com/seansongx/chromium-builds/releases/download/build-v158.0.8127.36.1/chromium-158.0.8127.36.1-pro-noserver.zip"
+                    "https://github.com/seansongx/chromium-builds/releases/download/build-v158.0.8127.36.1/chromium-158.0.8127.36.1.zip"
                 ]
             },
             "dll": {
@@ -37,7 +37,7 @@
             },
             "files": 353,
             "minToolkit": "2.0.0",
-            "publishedAt": "2026-12-10T13:39:37.995Z"
+            "publishedAt": "2026-12-10T14:08:41.830Z"
         }
     ]
 }
