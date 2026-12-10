@@ -8,15 +8,16 @@
             "latest": true,
             "retired": false,
             "archive": {
-                "name": "CloakBrowser-158.0.8127.36.1-macos-arm64-patched.zip",
+                "name": "chromium-macos-arm64-158.0.8127.36.1.zip",
                 "bytes": 179644818,
                 "sha256": "416b16fbafc4f6e2535e98fb340b12c134b72bcd0ac0a05415e1a5ca6c0db847",
                 "urls": [
-                    "https://gitlab.com/api/v4/projects/crazysong%2Fchromium-builds/packages/generic/cloakbrowser-macos/158.0.8127.36.1/CloakBrowser-158.0.8127.36.1-macos-arm64-patched.zip",
-                    "https://github.com/seansongx/chromium-builds/releases/download/build-v158.0.8127.36.1/CloakBrowser-158.0.8127.36.1-macos-arm64-patched.zip"
+                    "https://gitlab.com/api/v4/projects/crazysong%2Fchromium-builds/packages/generic/cloakbrowser-macos/158.0.8127.36.1/chromium-macos-arm64-158.0.8127.36.1.zip",
+                    "https://github.com/seansongx/chromium-builds/releases/download/build-v158.0.8127.36.1/chromium-macos-arm64-158.0.8127.36.1.zip"
                 ]
             },
-            "publishedAt": "2026-12-07T10:05:57.656Z"
+            "publishedAt": "2026-12-07T10:05:57.656Z",
+            "minToolkit": "2.0.0"
         },
         {
             "version": "158.0.8127.36.1",
@@ -24,11 +25,12 @@
             "latest": true,
             "retired": false,
             "archive": {
-                "name": "chromium-158.0.8127.36.1.zip",
+                "name": "chromium-windows-x64-158.0.8127.36.1.zip",
                 "bytes": 236543187,
                 "sha256": "8523a554511103c97a89135edb8560c9bc1d877dba219bdb241ff5835a0c63e5",
                 "urls": [
-                    "https://github.com/seansongx/chromium-builds/releases/download/build-v158.0.8127.36.1/chromium-158.0.8127.36.1.zip"
+                    "https://gitlab.com/api/v4/projects/crazysong%2Fchromium-builds/packages/generic/cloakbrowser-windows/158.0.8127.36.1/chromium-windows-x64-158.0.8127.36.1.zip",
+                    "https://github.com/seansongx/chromium-builds/releases/download/build-v158.0.8127.36.1/chromium-windows-x64-158.0.8127.36.1.zip"
                 ]
             },
             "dll": {
