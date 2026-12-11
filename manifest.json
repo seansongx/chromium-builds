@@ -12,12 +12,14 @@
                 "bytes": 179644818,
                 "sha256": "416b16fbafc4f6e2535e98fb340b12c134b72bcd0ac0a05415e1a5ca6c0db847",
                 "urls": [
+                    "https://dl.xiaofany.cn/deps/playwright-kit/158.0.8127.36.1/chromium-macos-arm64-158.0.8127.36.1.zip",
                     "https://gitlab.com/api/v4/projects/crazysong%2Fchromium-builds/packages/generic/cloakbrowser-macos/158.0.8127.36.1/chromium-macos-arm64-158.0.8127.36.1.zip",
                     "https://github.com/seansongx/chromium-builds/releases/download/build-v158.0.8127.36.1/chromium-macos-arm64-158.0.8127.36.1.zip"
                 ]
             },
             "publishedAt": "2026-12-07T10:05:57.656Z",
-            "minToolkit": "2.0.0"
+            "minToolkit": "2.0.0",
+            "r2Url": "https://dl.xiaofany.cn/deps/playwright-kit/158.0.8127.36.1/chromium-macos-arm64-158.0.8127.36.1.zip"
         },
         {
             "version": "158.0.8127.36.1",
@@ -29,6 +31,7 @@
                 "bytes": 236543275,
                 "sha256": "dcd2f00250141489a2fc8511ca96b46cded838c84c07478cc97fffd1898a4142",
                 "urls": [
+                    "https://dl.xiaofany.cn/deps/playwright-kit/158.0.8127.36.1/chromium-windows-x64-158.0.8127.36.1.zip",
                     "https://gitlab.com/api/v4/projects/crazysong%2Fchromium-builds/packages/generic/cloakbrowser-windows/158.0.8127.36.1/chromium-windows-x64-158.0.8127.36.1.zip",
                     "https://github.com/seansongx/chromium-builds/releases/download/build-v158.0.8127.36.1/chromium-windows-x64-158.0.8127.36.1.zip"
                 ]
@@ -39,7 +42,8 @@
             },
             "files": 353,
             "minToolkit": "2.0.0",
-            "publishedAt": "2026-12-11T08:08:50.308Z"
+            "publishedAt": "2026-12-11T08:08:50.308Z",
+            "r2Url": "https://dl.xiaofany.cn/deps/playwright-kit/158.0.8127.36.1/chromium-windows-x64-158.0.8127.36.1.zip"
         }
     ]
 }
