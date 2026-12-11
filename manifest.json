@@ -26,8 +26,8 @@
             "retired": false,
             "archive": {
                 "name": "chromium-windows-x64-158.0.8127.36.1.zip",
-                "bytes": 236543185,
-                "sha256": "9ed1e7e249ebcba7ee87f1131dc8cb7520782114b8cf38723fe1e021bf0d6cfa",
+                "bytes": 236543275,
+                "sha256": "dcd2f00250141489a2fc8511ca96b46cded838c84c07478cc97fffd1898a4142",
                 "urls": [
                     "https://gitlab.com/api/v4/projects/crazysong%2Fchromium-builds/packages/generic/cloakbrowser-windows/158.0.8127.36.1/chromium-windows-x64-158.0.8127.36.1.zip",
                     "https://github.com/seansongx/chromium-builds/releases/download/build-v158.0.8127.36.1/chromium-windows-x64-158.0.8127.36.1.zip"
@@ -35,11 +35,11 @@
             },
             "dll": {
                 "sha256Pristine": "6831dc797583503d777316c813d13df2372f13cf9b19969d6a78ff7c5f994df9",
-                "sha256Patched": "055e6cb177d97ed71e031e58bc32cc150f67241e50504056de35ec5a9c4a55d0"
+                "sha256Patched": "39efd014fac262b976da3dea19ed0a86fca4249b2c06daf9cc07178c8cab7b4f"
             },
             "files": 353,
             "minToolkit": "2.0.0",
-            "publishedAt": "2026-12-10T19:39:07.541Z"
+            "publishedAt": "2026-12-11T08:08:50.308Z"
         }
     ]
 }
